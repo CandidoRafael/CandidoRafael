@@ -1,34 +1,70 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=ffbd59&size=35&center=true&vCenter=true&width=1000&lines=Olá,+Meu+nome+é+Rafael+Candido;Eu+tenho+20+anos;E+estou+cursando+Ciências+da+Computação;Seja+Bem+Vindo!+:%29)](https://git.io/typing-svg)
+<div align="center">
 
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=CandidoRafael&show_icons=true&count_private=true&hide_border=true&title_color=FFBD59&icon_color=FFBD59&text_color=c9d1d9&bg_color=0d1117" alt="Rafael Candido github stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CandidoRafael&layout=compact&hide_border=true&title_color=FFBD59&text_color=FFF&bg_color=0d1117" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=800&color=F7A541&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Rafael+Candido+%F0%9F%91%8B;Software+Engineer;Full+Stack+%7C+TypeScript+%2B+React+%2B+Node.js" alt="Typing SVG" />
+
+<p>
+  <a href="https://www.linkedin.com/in/SEU-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:SEU-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://SEU-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfólio-F7A541?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfólio" /></a>
+</p>
+
 </div>
 
+---
 
-<div align="center"> 
-<a href = "mailto:cmp.1a.rafaelcandidodev@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/rafael-candido-68803a248/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="border-radius: 30px" target="_blank"></a> 
- </div>
- 
- <h2 style='color: ffbd59'>Skills</h2>
-<div style="display: inline_block"><br>
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Javascript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Typescript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
-  <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Redux" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg">
-  <img align="center" alt="MongoDB" height="30" width="40" src="https://icongr.am/devicon/mongodb-original.svg?size=128&color=currentColor">
-  <img align="center" alt="Node.JS" height="30" width="40" src="https://icongr.am/devicon/nodejs-original.svg?size=128&color=currentColor">
-  <img align="center" alt="Express" height="30" width="40" src="https://icongr.am/devicon/express-original.svg?size=128&color=ffffff">
-  <img align="center" alt="MySQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg">     
-  <img align="center" alt="Prisma" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg">     
-  <img align="center" alt="Git" height="30" width="40" src="https://icongr.am/devicon/git-original.svg?size=128&color=currentColor">
+### 👨‍💻 Sobre mim
+
+Sou **Software Engineer** focado em desenvolvimento **full stack** com **TypeScript, React e Node.js**.
+Gosto de transformar problemas reais em produtos simples de usar, com código limpo e bem testado.
+
+- 🔭 Atualmente trabalhando no **[RCode](https://github.com/CandidoRafael/RCode)**
+- 🌱 Estudando: _escreva aqui o que você está aprendendo (ex.: Next.js, Docker, testes)_
+- 💼 Aberto a oportunidades como **Desenvolvedor Full Stack / Front-end**
+- 📍 _Sua cidade, Brasil_ · 🇧🇷 Português · 🇺🇸 Inglês _(nível)_
+
+---
+
+### 🛠️ Tecnologias
+
+<div align="center">
+
+**Front-end**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,tailwind&theme=dark" alt="Front-end" />
+
+**Back-end & Banco de dados**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,mongodb,mysql&theme=dark" alt="Back-end" />
+
+**Ferramentas**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark" alt="Ferramentas" />
+
 </div>
+
+---
+
+### 🚀 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+| --- | --- | --- |
+| **[RCode](https://github.com/CandidoRafael/RCode)** | _Uma frase dizendo o que o projeto resolve._ | TypeScript · React · Node.js |
+| **[Portfolio](https://github.com/CandidoRafael/Portfolio)** | Meu portfólio pessoal com projetos e contato. | JavaScript · React |
+
+---
+
+### 📊 Estatísticas
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=CandidoRafael&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
+
+<br/>
+
+<!-- Gerado pelo workflow .github/workflows/snake.yml -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CandidoRafael/CandidoRafael/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/CandidoRafael/CandidoRafael/output/github-snake.svg" alt="Snake animation" />
+</picture>
+
 </div>
-
-
- 
-
-
