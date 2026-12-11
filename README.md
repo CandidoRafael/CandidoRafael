@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=800&color=F7A541&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Rafael+Candido+%F0%9F%91%8B;Software+Engineer;Full+Stack+%7C+TypeScript+%2B+React+%2B+Node.js" alt="Typing SVG" />
+<!-- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=800&color=F7A541&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Rafael+Candido+%F0%9F%91%8B;Software+Engineer;Full+Stack+%7C+TypeScript+%2B+React+%2B+Node.js" alt="Typing SVG" /> -->
 
 <p>
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/rafael-candido1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:SEU-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://SEU-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfólio-F7A541?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfólio" /></a>
 </p>
@@ -17,10 +17,9 @@
 Sou **Software Engineer** focado em desenvolvimento **full stack** com **TypeScript, React e Node.js**.
 Gosto de transformar problemas reais em produtos simples de usar, com código limpo e bem testado.
 
-- 🔭 Atualmente trabalhando no **[RCode](https://github.com/CandidoRafael/RCode)**
-- 🌱 Estudando: _escreva aqui o que você está aprendendo (ex.: Next.js, Docker, testes)_
+- 🔭 Atualmente trabalhando no **[Clairis IA]**
 - 💼 Aberto a oportunidades como **Desenvolvedor Full Stack / Front-end**
-- 📍 _Sua cidade, Brasil_ · 🇧🇷 Português · 🇺🇸 Inglês _(nível)_
+- 📍 Brasil · 🇧🇷 Português · 🇺🇸 Inglês Avançado
 
 ---
 
