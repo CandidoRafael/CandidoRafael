@@ -17,8 +17,7 @@
 Sou **Software Engineer** focado em desenvolvimento **full stack** com **TypeScript, React e Node.js**.
 Gosto de transformar problemas reais em produtos simples de usar, com código limpo e bem testado.
 
-- 🔭 Atualmente trabalhando no **[Clairis IA]**
-- 💼 Aberto a oportunidades como **Desenvolvedor Full Stack / Front-end**
+- 🔭 Atualmente trabalhando no **Clairis IA**
 - 📍 Brasil · 🇧🇷 Português · 🇺🇸 Inglês Avançado
 
 ---
